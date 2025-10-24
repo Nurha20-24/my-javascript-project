@@ -1,6 +1,3 @@
 # HTML/JS starter template
 
-Valmis pohja JS-harjoituksiin
-
--prettier conf
--eslint conf
+Ensimmäinen esimerkki paikllisesti ajettavasta JS-koodista
