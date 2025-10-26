@@ -1,6 +1,7 @@
-# HTML/JS starter template
+## Web-Sovelluskehitys
 
-Valmis pohja JS-harjoituksiin
+### Week 1 Exercises
 
--prettier conf
--eslint conf
+### Arrays and function tasks
+
+- **_Live Demo: https://users.metropolia.fi/~nurha/my-javascript-project/ _**
